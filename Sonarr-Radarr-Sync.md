@@ -14,6 +14,7 @@ This script looks for movies with a specific quality setting on one server and c
 
 Sonarr:
 `sudo ansible-playbook cloudbox.yml --tags sonnar_sync`
+
 Radarr:
 `sudo ansible-playbook cloudbox.yml --tags radarr_sync`
 
@@ -21,6 +22,7 @@ Navigate to the desired `/opt` folder
 
 Sonarr:
 `cd /opt/sonarr_sync/`
+
 
 Radarr:
 `cd /opt/radarr_sync/`
@@ -30,7 +32,7 @@ Edit the provided config.
 
 Note: If you have already set up Radarr/Sonarr and Radarr4k/Sonarr4k your api keys will be provided. If not you can fill it in or remove "Config.txt" and run the install again.
 
-If you rolled with the basic paths when setting up Radarr and Sonarr you can leave `rootFolders = /movies` and `current_path = /movies/` alone.
+If you rolled with the basic paths when setting up Radarr and Sonarr you can leave `rootFolders = ` and `current_path = ` alone.
 
 Set the desired path for Radarr4k/Sonarr4k in `new_path = /Movies4k/` 
 
